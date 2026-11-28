@@ -133,7 +133,6 @@ This project is supported by research on Positive–Unlabeled Learning and Semi-
 
 - Praveen Angadi – Team Leader
 - Basavant Mahalingapur
-- Vishal Naik
 - Adarsh Kadam
 - Pramod Bhat
 
